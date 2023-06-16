@@ -1,7 +1,2 @@
-![team-img-2](https://github.com/dragosjj/goit-markup-hw-01/assets/136336350/7c6a025f-1498-4a30-84b5-5dfa2b24cc83)
-![team-img-3](https://github.com/dragosjj/goit-markup-hw-01/assets/136336350/deda9c9f-2e50-4eda-80d0-f6f96874eb21)
-![team-img-4](https://github.com/dragosjj/goit-markup-hw-01/assets/136336350/5ff909df-ddb9-4bd3-befe-4bdb4df87096)
-![third-image-section3](https://github.com/dragosjj/goit-markup-hw-01/assets/136336350/1c8a6a9e-1a2d-4e99-b9bd-c6cbe00112a6)
-![first-image-section3](https://github.com/dragosjj/goit-markup-hw-01/assets/136336350/660fcd8a-8925-4424-8437-e6fdc4383ad0)
-![second-image-section3](https://github.com/dragosjj/goit-markup-hw-01/assets/136336350/8ea426f3-0adc-4c65-9a21-690dafba5370)
+
 ![team-img-1](https://github.com/dragosjj/goit-markup-hw-01/assets/136336350/a85281cd-c669-4117-a995-0fb0cc67baaf)
